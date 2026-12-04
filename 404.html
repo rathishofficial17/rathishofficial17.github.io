@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Page not found · Rathish R</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#0b0720" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;600&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: 24px 16px;
+        overflow: hidden;
+        text-align: center;
+        color: #f5f3ff;
+        font-family: Outfit, system-ui, sans-serif;
+        background:
+          radial-gradient(
+            700px 500px at 50% 45%,
+            rgba(139, 92, 246, 0.25),
+            transparent 65%
+          ),
+          #0b0720;
+      }
+      .orb {
+        position: fixed;
+        left: 50%;
+        top: 46%;
+        width: min(560px, 92vw);
+        aspect-ratio: 1;
+        translate: -50% -50%;
+        border-radius: 50%;
+        pointer-events: none;
+        background: radial-gradient(
+          circle at 35% 30%,
+          rgba(192, 132, 252, 0.18),
+          rgba(20, 11, 51, 0.6) 60%
+        );
+        border: 1px solid rgba(216, 180, 254, 0.18);
+        -webkit-mask-image: radial-gradient(circle, #000 99%, transparent);
+        animation: spin 40s linear infinite;
+      }
+      .orb::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 50%;
+        background-image: radial-gradient(
+          rgba(214, 190, 255, 0.45) 1px,
+          transparent 1.6px
+        );
+        background-size: 14px 14px;
+        -webkit-mask-image: radial-gradient(
+          circle at 40% 35%,
+          #000 30%,
+          transparent 72%
+        );
+      }
+      @keyframes spin {
+        to {
+          rotate: 360deg;
+        }
+      }
+      main {
+        position: relative;
+        max-width: 520px;
+      }
+      .code {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        letter-spacing: 3px;
+        color: #c084fc;
+      }
+      h1 {
+        font-weight: 600;
+        font-size: clamp(96px, 28vw, 180px);
+        line-height: 0.9;
+        letter-spacing: -0.05em;
+        margin-top: 10px;
+        background: linear-gradient(180deg, #fff 30%, #b9a9d9);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      h2 {
+        font-weight: 300;
+        font-size: clamp(24px, 6vw, 34px);
+        margin-top: 8px;
+      }
+      h2 b {
+        font-weight: 500;
+        background: linear-gradient(110deg, #c084fc, #8b5cf6 55%, #ec4899);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      p {
+        margin-top: 12px;
+        color: #a99ac8;
+        font-size: 16px;
+      }
+      .a {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 28px;
+      }
+      a {
+        display: inline-flex;
+        align-items: center;
+        height: 52px;
+        padding: 0 24px;
+        border-radius: 99px;
+        font-weight: 600;
+        font-size: 15px;
+        text-decoration: none;
+        transition: transform 0.3s;
+      }
+      a:hover {
+        transform: translateY(-2px);
+      }
+      .g {
+        background: linear-gradient(110deg, #c084fc, #8b5cf6 55%, #ec4899);
+        color: #1a0b2e;
+        box-shadow: 0 18px 50px -14px rgba(139, 92, 246, 0.6);
+      }
+      .l {
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        color: #f5f3ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="orb" aria-hidden="true"></div>
+    <main>
+      <p class="code">HTTP 404 · NOT FOUND</p>
+      <h1>404</h1>
+      <h2>This route isn't <b>in the cloud.</b></h2>
+      <p>
+        The link may be old or mistyped. Everything about my work is on the home
+        page.
+      </p>
+      <div class="a">
+        <a class="g" href="/">Back to home →</a
+        ><a class="l" href="/#migrations">See my work</a>
+      </div>
+    </main>
+  </body>
+</html>
